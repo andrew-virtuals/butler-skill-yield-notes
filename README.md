@@ -1,5 +1,11 @@
 # options-trading
 
+> **Archived.** This repository is no longer maintained. `options-trading` now lives in the
+> [butler-skills](https://github.com/Virtual-Protocol/butler-skills) repo, and is no longer
+> listed in the hub. Options are traded through the venue skills `derive-xyz`,
+> `paradex-trade` and `rysk-finance`, also in butler-skills. Open issues and pull requests
+> there.
+
 The `options-trading` skill for [Butler](https://github.com/Virtual-Protocol/butler-skills):
 selling cash-secured puts, buying calls and puts, and closing them on **Derive**,
 **Paradex** and **Rysk**, through Butler's `acp options` rail. This README is for the
